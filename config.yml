@@ -1,0 +1,23 @@
+# One solar cold room for about five tonnes of tomatoes on a farm. All numbers are my guesses.
+target: 8            # deg C inside the room
+bank: 24             # kWh of cold that the plates can hold when they are frozen
+panel: 7.2           # kW of cold made at noon on a clear day
+plate: 0.45          # kW from air to plates for each kelvin (plates sit at 0 deg C)
+wall: 0.014          # kW that leak in for each kelvin
+breath: 0.00003      # kW of heat that a kilogram of cold tomatoes gives off
+cp: 0.00111          # kWh to change a kilogram by one kelvin
+slow: 5              # hours: how slowly a crate follows the air in the room
+slow_out: 7          # the same for a crate outside in the night air
+wet: 3               # kelvin that a wet cloth takes off the air temperature
+field: 31            # deg C of tomatoes that come in from the field
+harvest: [1100, 0.35] # kg picked each evening, and how much it differs
+label: 500           # kg each night when the same amount goes in every time
+air: [25, 7]         # deg C: average and half the swing between day and night
+clear: [0.25, 1.0]   # share of a clear day's sun: worst and best
+stay: 5              # days until the truck takes a harvest
+q10: 2.4             # how much faster tomatoes age for each 10 kelvin
+half: 9              # days at 8 deg C after which half of the tomatoes are too soft
+steep: 1.1
+crate: 20            # kg
+days: 20
+runs: 300
