@@ -52,3 +52,5 @@ npm install && npm run build
 I had no measured data. The size of the plates and panels, the leaks and the ageing of the tomatoes are my guesses (`config.yml`). Door openings, humidity and the way air moves between stacked crates are left out, and stacked crates cool more slowly in the middle than here. A first real check would be a thermometer in one old crate and one new crate for a week, next to the reading of the plates.
 
 A practice project by Harsh Paswan. Not connected to any company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
