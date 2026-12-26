@@ -1,5 +1,7 @@
 # Until sunrise
 
+> **How many warm crates can a solar cold room take at night?** Loading everything softens 19% of the tomatoes. Loading only what the ice can cool makes it 8%.
+
 A solar cold room without a battery stores its cold as ice. By day the sun freezes plates under the roof, and at night the melting ice cools the crates. But the harvest comes in at sunset, warm from the field. How much of it should go in before the sun is back?
 
 **[Load the room](https://harshpaswanpro.github.io/until-sunrise/)**
